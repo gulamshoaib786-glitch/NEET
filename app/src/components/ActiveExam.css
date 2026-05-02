@@ -1,0 +1,73 @@
+/* ActiveExam specific styles */
+
+/* Prevent text selection in exam interface */
+.exam-option {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Smooth transitions for option selection */
+.exam-option {
+  transition: all 0.2s ease;
+}
+
+/* Question palette button styles */
+.palette-btn {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Custom scrollbar for exam content */
+.exam-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.exam-content::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.exam-content::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 3px;
+}
+
+/* Timer pulse animation */
+@keyframes timer-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.timer-critical {
+  animation: timer-pulse 1s ease-in-out infinite;
+}
+
+/* Fullscreen styles */
+:fullscreen {
+  background: white;
+}
+
+:-webkit-full-screen {
+  background: white;
+}
+
+:-moz-full-screen {
+  background: white;
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+  .exam-sidebar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 40;
+    max-height: 40vh;
+  }
+}
+
+/* Disable overscroll on exam */
+.exam-container {
+  overscroll-behavior: none;
+}
